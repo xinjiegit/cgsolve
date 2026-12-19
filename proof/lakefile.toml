@@ -1,0 +1,17 @@
+name = "stable_qr_reconstruction"
+version = "0.1.0"
+defaultTargets = ["Reconstruction"]
+
+moreLeanArgs = ["--trust=0", "-j1"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "71a80585ee495fc24472fd0eaffc89d94e4fd8d6"
+
+[[lean_lib]]
+name = "Reconstruction"
+roots = ["TheoremTarget", "GeneralTarget", "BinaryRounding", "GridArithmetic", "RoundingSpecification", "ConcreteSolver", "ExecutionFacts", "ScalarProof", "ErrorFreeTransforms", "KernelBounds", "QuotientBound", "StateInvariants", "Triangularity", "HaarStructure", "NormFacts", "CommonMap", "GateFacts", "PhysicalMap", "LocalDefects", "VectorBounds", "DeferredRHS", "HaarWeights", "HaarLocal", "PairEmbedding", "DisjointPairs", "RowPairs", "HaarLevel", "HaarSeed", "HaarSchedule", "HaarPrefixBounds", "CommonTransport", "HaarMatrixTransport", "RhsTransport", "EliminationLocality", "EliminationSchedule", "LayerGrouping", "PairNorms", "EliminationLayer", "LayerRhsGrowth", "LayerMatrices", "LayerRhsTransport", "RhsAllowance", "PreparationGeometry", "PhysicalCharges", "ColumnTransitions", "RankedZeros", "LayerColumns", "ColumnLifetimes", "MatrixTransport", "MatrixAllowance", "MatrixCompletion", "ScalarBudgets", "ScalarDomains", "RhsEnvelope", "ScalarClosure", "SubstitutionTrace", "SubstitutionAccumulation", "SubstitutionResidual", "SubstitutionPerturbation", "FullPerturbation", "GeneralForward", "OpenObligations", "Audit", "OriginalBackward", "ManuscriptSign", "ManuscriptScalar", "AlignmentNonvacuity", "AlignmentAudit", "OrderedBlocked", "FirstOrder"]

@@ -1,0 +1,40 @@
+diff -ru a/solver/apple/float32/solver.cpp d/solver/apple/float32/solver.cpp
+--- a/solver/apple/float32/solver.cpp
++++ d/solver/apple/float32/solver.cpp
+@@ -12,6 +12,7 @@
+ #include <memory>
+ #include "resident_team.hpp"
+ #include <cstdlib>
++#include <cstdio>
+ inline int cg_threads(const char*name,int fallback){return fallback;}
+ #include "io_kernels.hpp"
+ 
+@@ -193,6 +194,8 @@
+                   if (keys[a] != keys[b]) return keys[a] < keys[b];
+                   return a < b;
+               });
++    // column_order study: write the selected permutation (uint64 per column) to $CG_DUMP_ORDER.
++    if (const char* d = std::getenv("CG_DUMP_ORDER")) { if (FILE* fp = std::fopen(d, "wb")) { for (std::size_t j = 0; j < s.n; ++j) { unsigned long long v = s.permutation[j]; std::fwrite(&v, 8, 1, fp); } std::fclose(fp); } }
+     return 0;
+ }
+ 
+diff -ru a/solver/apple/float64/solver.cpp d/solver/apple/float64/solver.cpp
+--- a/solver/apple/float64/solver.cpp
++++ d/solver/apple/float64/solver.cpp
+@@ -12,6 +12,7 @@
+ #include <memory>
+ #include "resident_team.hpp"
+ #include <cstdlib>
++#include <cstdio>
+ inline int cg_threads(const char*name,int fallback){return fallback;}
+ #include "io_kernels.hpp"
+ 
+@@ -193,6 +194,8 @@
+                   if (keys[a] != keys[b]) return keys[a] < keys[b];
+                   return a < b;
+               });
++    // column_order study: write the selected permutation (uint64 per column) to $CG_DUMP_ORDER.
++    if (const char* d = std::getenv("CG_DUMP_ORDER")) { if (FILE* fp = std::fopen(d, "wb")) { for (std::size_t j = 0; j < s.n; ++j) { unsigned long long v = s.permutation[j]; std::fwrite(&v, 8, 1, fp); } std::fclose(fp); } }
+     return 0;
+ }
+ 

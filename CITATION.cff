@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "Compensated scaled-Givens QR solver: code, experiments and results"
+authors:
+  - family-names: "He"
+    given-names: "Xinjie"
+    affiliation: "University of California, Los Angeles"
+  - family-names: "Chae"
+    given-names: "Hyunsik"
+    affiliation: "University of California, Los Angeles"
+  - family-names: "Ryu"
+    given-names: "Ernest K."
+    affiliation: "University of California, Los Angeles"
+license: MIT
+repository-code: "https://github.com/xinjiegit/cgsolve"
+preferred-citation:
+  type: article
+  title: "Compensated Scaled-Givens QR for Linear Systems: Fast and stable in theory and practice, Lean verification, and rapid AI-assisted development"
+  authors:
+    - family-names: "He"
+      given-names: "Xinjie"
+      affiliation: "University of California, Los Angeles"
+    - family-names: "Chae"
+      given-names: "Hyunsik"
+      affiliation: "University of California, Los Angeles"
+    - family-names: "Ryu"
+      given-names: "Ernest K."
+      affiliation: "University of California, Los Angeles"
+  year: 2026

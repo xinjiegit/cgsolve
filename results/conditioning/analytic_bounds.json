@@ -1,0 +1,170 @@
+[
+ {
+  "case_id": "1025_DenseDD_32",
+  "K_upper": "131185/2049",
+  "four_n_u_K_upper": "134464625/8594128896",
+  "conditioning_certified": true,
+  "forward_bound_upper": "134464625/8459664271"
+ },
+ {
+  "case_id": "1025_DenseDD_64",
+  "K_upper": "131185/2049",
+  "four_n_u_K_upper": "134464625/4613937818241073152",
+  "conditioning_certified": true,
+  "forward_bound_upper": "134464625/4613937818106608527"
+ },
+ {
+  "case_id": "1025_BandDD_32",
+  "K_upper": "131175/3073",
+  "four_n_u_K_upper": "134454375/12889096192",
+  "conditioning_certified": true,
+  "forward_bound_upper": "134454375/12754641817"
+ },
+ {
+  "case_id": "1025_BandDD_64",
+  "K_upper": "131175/3073",
+  "four_n_u_K_upper": "134454375/6919780827454767104",
+  "conditioning_certified": true,
+  "forward_bound_upper": "134454375/6919780827320312729"
+ },
+ {
+  "case_id": "1025_Wilkinson_32",
+  "K_upper": "726",
+  "four_n_u_K_upper": "372075/2097152",
+  "conditioning_certified": true,
+  "forward_bound_upper": "372075/1725077"
+ },
+ {
+  "case_id": "1025_Wilkinson_64",
+  "K_upper": "726",
+  "four_n_u_K_upper": "372075/1125899906842624",
+  "conditioning_certified": true,
+  "forward_bound_upper": "372075/1125899906470549"
+ },
+ {
+  "case_id": "2400_DenseDD_32",
+  "K_upper": "470180/4799",
+  "four_n_u_K_upper": "8815875/157253632",
+  "conditioning_certified": true,
+  "forward_bound_upper": "8815875/148437757"
+ },
+ {
+  "case_id": "2400_DenseDD_64",
+  "K_upper": "470180/4799",
+  "four_n_u_K_upper": "8815875/84424900827152384",
+  "conditioning_certified": true,
+  "forward_bound_upper": "8815875/84424900818336509"
+ },
+ {
+  "case_id": "2400_BandDD_32",
+  "K_upper": "156722/2399",
+  "four_n_u_K_upper": "5877075/157220864",
+  "conditioning_certified": true,
+  "forward_bound_upper": "5877075/151343789"
+ },
+ {
+  "case_id": "2400_BandDD_64",
+  "K_upper": "156722/2399",
+  "four_n_u_K_upper": "5877075/84407308641107968",
+  "conditioning_certified": true,
+  "forward_bound_upper": "5877075/84407308635230893"
+ },
+ {
+  "case_id": "2400_Wilkinson_32",
+  "K_upper": "1699",
+  "four_n_u_K_upper": "127425/131072",
+  "conditioning_certified": true,
+  "forward_bound_upper": "127425/3647"
+ },
+ {
+  "case_id": "2400_Wilkinson_64",
+  "K_upper": "1699",
+  "four_n_u_K_upper": "127425/70368744177664",
+  "conditioning_certified": true,
+  "forward_bound_upper": "127425/70368744050239"
+ },
+ {
+  "case_id": "4097_DenseDD_32",
+  "K_upper": "1048801/8193",
+  "four_n_u_K_upper": "4296937697/34363932672",
+  "conditioning_certified": true,
+  "forward_bound_upper": "4296937697/30066994975"
+ },
+ {
+  "case_id": "4097_DenseDD_64",
+  "K_upper": "1048801/8193",
+  "four_n_u_K_upper": "4296937697/18448995873523236864",
+  "conditioning_certified": true,
+  "forward_bound_upper": "4296937697/18448995869226299167"
+ },
+ {
+  "case_id": "4097_BandDD_32",
+  "K_upper": "1048782/12289",
+  "four_n_u_K_upper": "2148429927/25771900928",
+  "conditioning_certified": true,
+  "forward_bound_upper": "2148429927/23623471001"
+ },
+ {
+  "case_id": "4097_BandDD_64",
+  "K_upper": "1048782/12289",
+  "four_n_u_K_upper": "2148429927/13836183955189006336",
+  "conditioning_certified": true,
+  "forward_bound_upper": "2148429927/13836183953040576409"
+ },
+ {
+  "case_id": "4097_Wilkinson_32",
+  "K_upper": "2899",
+  "four_n_u_K_upper": "11877203/4194304",
+  "conditioning_certified": false,
+  "forward_bound_upper": null
+ },
+ {
+  "case_id": "4097_Wilkinson_64",
+  "K_upper": "2899",
+  "four_n_u_K_upper": "11877203/2251799813685248",
+  "conditioning_certified": true,
+  "forward_bound_upper": "11877203/2251799801808045"
+ },
+ {
+  "case_id": "5777_DenseDD_32",
+  "K_upper": "1756171/11553",
+  "four_n_u_K_upper": "10145399867/48456794112",
+  "conditioning_certified": true,
+  "forward_bound_upper": "10145399867/38311394245"
+ },
+ {
+  "case_id": "5777_DenseDD_64",
+  "K_upper": "1756171/11553",
+  "four_n_u_K_upper": "10145399867/26015043247505670144",
+  "conditioning_certified": true,
+  "forward_bound_upper": "10145399867/26015043237360270277"
+ },
+ {
+  "case_id": "5777_BandDD_32",
+  "K_upper": "1756149/17329",
+  "four_n_u_K_upper": "10145272773/72683094016",
+  "conditioning_certified": true,
+  "forward_bound_upper": "10145272773/62537821243"
+ },
+ {
+  "case_id": "5777_BandDD_64",
+  "K_upper": "1756149/17329",
+  "four_n_u_K_upper": "10145272773/39021438971351662592",
+  "conditioning_certified": true,
+  "forward_bound_upper": "10145272773/39021438961206389819"
+ },
+ {
+  "case_id": "5777_Wilkinson_32",
+  "K_upper": "4087",
+  "four_n_u_K_upper": "23610599/4194304",
+  "conditioning_certified": false,
+  "forward_bound_upper": null
+ },
+ {
+  "case_id": "5777_Wilkinson_64",
+  "K_upper": "4087",
+  "four_n_u_K_upper": "23610599/2251799813685248",
+  "conditioning_certified": true,
+  "forward_bound_upper": "23610599/2251799790074649"
+ }
+]

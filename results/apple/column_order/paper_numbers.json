@@ -1,0 +1,69 @@
+{
+  "wilkinson_accuracy": {
+    "float32": {
+      "ours_with_sort": [
+        3.7096726269196914e-08,
+        5.960464477539063e-08
+      ],
+      "ours_without_sort": [
+        6.054859120332511e-06,
+        2.693432846523276e-05
+      ],
+      "lu_without_sort_failures": 4,
+      "lu_with_sort_exact": 4,
+      "qr_improvement_from_sort": [
+        34.597090823249495,
+        208.6242555000054
+      ],
+      "qr_with_sort_less_accurate_than_ours": true,
+      "systems": 4
+    },
+    "float64": {
+      "ours_with_sort": [
+        0.0,
+        0.0
+      ],
+      "ours_without_sort": [
+        8.752396393688695e-15,
+        4.70988748215791e-14
+      ],
+      "lu_without_sort_failures": 4,
+      "lu_with_sort_exact": 4,
+      "qr_improvement_from_sort": [
+        33.30863537385871,
+        175.56038738262652
+      ],
+      "qr_with_sort_less_accurate_than_ours": true,
+      "systems": 4
+    }
+  },
+  "wilkinson_speed": {
+    "float32": {
+      "ours_time_without_over_with_sort_geomean": 2.414204170455985,
+      "range": [
+        1.6853015314553776,
+        3.7208297525478624
+      ],
+      "ours_over_fastest_qr_without_sort_n_ge_2400": [
+        0.9604669945424454,
+        1.0810483599403
+      ]
+    },
+    "float64": {
+      "ours_time_without_over_with_sort_geomean": 2.7329814495787614,
+      "range": [
+        1.667102429197518,
+        4.934011331874146
+      ],
+      "ours_over_fastest_qr_without_sort_n_ge_2400": [
+        0.9293152867257229,
+        1.1198870561381147
+      ]
+    }
+  },
+  "controls": {
+    "fastest_qr_time_ratio_geomean": 0.9970303257932633,
+    "ours_band_grcar_frank_time_ratio_geomean": 1.0009739022803767,
+    "lu_time_ratio_geomean": 0.9979236485283507
+  }
+}

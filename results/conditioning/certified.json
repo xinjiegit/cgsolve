@@ -1,0 +1,686 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "n": 1025,
+      "K_estimates": [
+        280896.9903533089,
+        280896.99035330897
+      ],
+      "last_relative_changes": [
+        0,
+        1.036749853684993e-15
+      ],
+      "frobenius_estimate": 1024.6389801516184,
+      "K_lower": 280896.99023996247,
+      "family": "Gaussian",
+      "source_case": "1025_Gaussian_64",
+      "raw_sha256": "00859aed4f53701d1346bc0ad7de78fc3bbe0d116f936d147badd130685b91f9",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "618302235645553375/9007199254740992",
+      "premise_excluded_32": true,
+      "q_estimate_32": 68.64533784678976,
+      "bound_estimate_32": null,
+      "q_lower_64": "618302235645553375/4835703278458516698824704",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.2786190555764317e-07,
+      "bound_estimate_64": 1.2786192190631214e-07
+    },
+    {
+      "n": 1025,
+      "K_estimates": [
+        73339.80430052501,
+        73339.80430052527
+      ],
+      "last_relative_changes": [
+        2.3836066827278178e-15,
+        1.390437231591222e-15
+      ],
+      "frobenius_estimate": 1025.11572517448,
+      "K_lower": 73339.8042910927,
+      "family": "Rademacher",
+      "source_case": "1025_Rademacher_64",
+      "raw_sha256": "459d345b5ce28b49cb7764dd741c9c994f12c942105ee30c1f46cb64f14eb3d8",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "2582934899587325725/144115188075855872",
+      "premise_excluded_32": true,
+      "q_estimate_32": 17.922711231240847,
+      "bound_estimate_32": null,
+      "q_lower_64": "2582934899587325725/77371252455336267181195264",
+      "premise_excluded_64": false,
+      "q_estimate_64": 3.3383651135937956e-08,
+      "bound_estimate_64": 3.338365225040616e-08
+    },
+    {
+      "n": 1025,
+      "K_estimates": [
+        32.922727027370506,
+        32.91192848827199
+      ],
+      "last_relative_changes": [
+        4.22438031446849e-05,
+        3.563310617933854e-05
+      ],
+      "frobenius_estimate": 16.013672232787798,
+      "K_lower": 32.92272702608354,
+      "family": "DenseDD",
+      "source_case": "1025_DenseDD_64",
+      "raw_sha256": "25991f9ad17ef368731c79aa29be5467d089e95b45feda200deb77378b4f31ea",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "4749298459245551875/590295810358705651712",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.008045624542964641,
+      "bound_estimate_32": 0.008110881651444586,
+      "q_lower_64": "4749298459245551875/316912650057057350374175801344",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.4986143527486625e-11,
+      "bound_estimate_64": 1.4986143527711208e-11
+    },
+    {
+      "n": 1025,
+      "K_estimates": [
+        32.5956599734261,
+        32.606624642345786
+      ],
+      "last_relative_changes": [
+        3.592678494078026e-05,
+        3.650737972547857e-05
+      ],
+      "frobenius_estimate": 16.0125730709587,
+      "K_lower": 32.60662464107138,
+      "family": "BandDD",
+      "source_case": "1025_BandDD_64",
+      "raw_sha256": "04255ddcec89fa9a6b02957267a5811a1cd3a42da789328d3521361a88fec1d9",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "2351849408561283675/295147905179352825856",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.007968375744439227,
+      "bound_estimate_32": 0.008032380772557373,
+      "q_lower_64": "2351849408561283675/158456325028528675187087900672",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.4842256427629342e-11,
+      "bound_estimate_64": 1.4842256427849634e-11
+    },
+    {
+      "n": 1025,
+      "family": "Frank",
+      "source_case": "1025_Frank_64",
+      "frobenius_squared_exact": "92702247425",
+      "log10_K_lower": 2645.2174265172516,
+      "log10_K_upper": 2648.5291803783075,
+      "bound_formula": "sqrt(F2)*(n-1)! <= K <= 2*n*sqrt(F2)*(n-1)!",
+      "premise_false_both_precisions": true,
+      "method": "Analytic factorial lower/upper bound; displayed logarithms are approximations, not outward decimal intervals. No floating inverse or spurious condition estimate."
+    },
+    {
+      "n": 1025,
+      "K_estimates": [
+        79.96673707749746,
+        79.91686511516465
+      ],
+      "last_relative_changes": [
+        1.3675861964569244e-05,
+        1.7707994805573186e-05
+      ],
+      "frobenius_estimate": 71.54019849007969,
+      "K_lower": 79.9667370740078,
+      "inverse_residual_norm_upper": 2.1803832805841057e-15,
+      "inverse_norm_upper": 1.8985386325174265,
+      "K_upper": 135.82183061138122,
+      "family": "Grcar",
+      "source_case": "1025_Grcar_64",
+      "raw_sha256": "fde04ebf108eb933e7c5fd9844d56feaaa8a8e1c49785b09022eeef8debbe2be",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "2883918917740229175/147573952589676412928",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.019542194725140308,
+      "bound_estimate_32": 0.019931703965232736,
+      "q_upper_32": "4898275971667577725/147573952589676412928",
+      "premise_certified_32": true,
+      "bound_upper_32": "4898275971667577725/142675676618008835203",
+      "q_lower_64": "2883918917740229175/79228162514264337593543950336",
+      "premise_excluded_64": false,
+      "q_estimate_64": 3.640017421010939e-11,
+      "bound_estimate_64": 3.6400174211434365e-11,
+      "q_upper_64": "4898275971667577725/79228162514264337593543950336",
+      "premise_certified_64": true,
+      "bound_upper_64": "4898275971667577725/79228162509366061621876372611"
+    },
+    {
+      "n": 1025,
+      "K_estimates": [
+        513.2489646629879,
+        513.2489648629745
+      ],
+      "last_relative_changes": [
+        1.4038039671103167e-10,
+        3.4629802263892984e-11
+      ],
+      "frobenius_estimate": 725.8436470755944,
+      "K_lower": 513.2489648372351,
+      "family": "Wilkinson",
+      "source_case": "1025_Wilkinson_64",
+      "raw_sha256": "347a85bc52d2d0df6162f0942eba5edf1f16f3ebd99ce4cb08d632614f8185ba",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "4627450279216790075/36893488147419103232",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.12542729115117762,
+      "bound_estimate_32": 0.14341551009094983,
+      "q_lower_64": "4627450279216790075/19807040628566084398385987584",
+      "premise_excluded_64": false,
+      "q_estimate_64": 2.3362653544391994e-10,
+      "bound_estimate_64": 2.336265354985013e-10
+    },
+    {
+      "n": 2400,
+      "K_estimates": [
+        1163904.805091287,
+        1163904.8050912835
+      ],
+      "last_relative_changes": [
+        3.867375723582215e-15,
+        3.047023297367815e-15
+      ],
+      "frobenius_estimate": 2399.6046630614396,
+      "K_lower": 1163904.8020989737,
+      "family": "Gaussian",
+      "source_case": "2400_Gaussian_64",
+      "raw_sha256": "2643577398c013d375ec35258d8f0378549db4d10eee1ec65052b1a987d3d6b4",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "93729994887608325/140737488355328",
+      "premise_excluded_32": true,
+      "q_estimate_32": 665.9916716144297,
+      "bound_estimate_32": null,
+      "q_lower_64": "93729994887608325/75557863725914323419136",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.240506156560834e-06,
+      "bound_estimate_64": 1.2405076954182675e-06
+    },
+    {
+      "n": 2400,
+      "K_estimates": [
+        100188.75922224566,
+        100188.75922224602
+      ],
+      "last_relative_changes": [
+        3.063925839760683e-15,
+        2.553271533133893e-15
+      ],
+      "frobenius_estimate": 2400.128746546735,
+      "K_lower": 100188.75917851948,
+      "family": "Rademacher",
+      "source_case": "2400_Rademacher_64",
+      "raw_sha256": "083f69fc5187009fbe97d82dc8772622da2c6b6e561f15066c711931fa90d30e",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "32273058307392075/562949953421312",
+      "premise_excluded_32": true,
+      "q_estimate_32": 57.32846787771951,
+      "bound_estimate_32": null,
+      "q_lower_64": "32273058307392075/302231454903657293676544",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.0678259260527699e-07,
+      "bound_estimate_64": 1.0678260400780029e-07
+    },
+    {
+      "n": 2400,
+      "K_estimates": [
+        49.831691419668445,
+        49.83716093803433
+      ],
+      "last_relative_changes": [
+        3.7280699294718013e-05,
+        3.211347847045816e-05
+      ],
+      "frobenius_estimate": 28.69748247906253,
+      "K_lower": 49.83716092641592,
+      "family": "DenseDD",
+      "source_case": "2400_DenseDD_64",
+      "raw_sha256": "9c05579287cef30284f56cf520db0f96a7bf084032408688dd3f61174b8bbbdd",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "131511691041451275/4611686018427387904",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.02851705223352489,
+      "bound_estimate_32": 0.029354145946759135,
+      "q_lower_64": "131511691041451275/2475880078570760549798248448",
+      "premise_excluded_64": false,
+      "q_estimate_64": 5.311714901314097e-11,
+      "bound_estimate_64": 5.3117149015962404e-11
+    },
+    {
+      "n": 2400,
+      "K_estimates": [
+        49.496015435395,
+        49.50448017299232
+      ],
+      "last_relative_changes": [
+        3.631959609676504e-05,
+        3.555752119762928e-05
+      ],
+      "frobenius_estimate": 28.696641749443835,
+      "K_lower": 49.50448016145119,
+      "family": "BandDD",
+      "source_case": "2400_BandDD_64",
+      "raw_sha256": "16d969b338f4188a79b9b5206a6533a892af0a47e49d0ea2894e9acdbd6948ee",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "522535215019410225/18446744073709551616",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.028326690772815123,
+      "bound_estimate_32": 0.029152484177366777,
+      "q_lower_64": "522535215019410225/9903520314283042199192993792",
+      "premise_excluded_64": false,
+      "q_estimate_64": 5.27625731617494e-11,
+      "bound_estimate_64": 5.2762573164533287e-11
+    },
+    {
+      "n": 2400,
+      "family": "Frank",
+      "source_case": "2400_Frank_64",
+      "frobenius_squared_exact": "2774015520800",
+      "log10_K_lower": 7075.1307773763665,
+      "log10_K_upper": 7078.812018613742,
+      "bound_formula": "sqrt(F2)*(n-1)! <= K <= 2*n*sqrt(F2)*(n-1)!",
+      "premise_false_both_precisions": true,
+      "method": "Analytic factorial lower/upper bound; displayed logarithms are approximations, not outward decimal intervals. No floating inverse or spurious condition estimate."
+    },
+    {
+      "n": 2400,
+      "K_estimates": [
+        122.45019229684873,
+        122.38009518811344
+      ],
+      "last_relative_changes": [
+        8.592700919859461e-06,
+        2.0280142694679605e-05
+      ],
+      "frobenius_estimate": 109.51255635770723,
+      "K_lower": 122.45019226768838,
+      "inverse_residual_norm_upper": 2.1803832805846484e-15,
+      "inverse_norm_upper": 1.8985386325175793,
+      "K_upper": 207.91381899086585,
+      "family": "Grcar",
+      "source_case": "2400_Grcar_64",
+      "raw_sha256": "ecb61ac8c39a25640ba080d533b1e9c02f6fd3fbe2691c3720f11f20788828c3",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "323124984532152525/4611686018427387904",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.07006656205950663,
+      "bound_estimate_32": 0.07534578196766617,
+      "q_upper_32": "548648787733851675/4611686018427387904",
+      "premise_certified_32": true,
+      "bound_upper_32": "548648787733851675/4063037230693536229",
+      "q_lower_64": "323124984532152525/2475880078570760549798248448",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.3050914194342985e-10,
+      "bound_estimate_64": 1.3050914196046248e-10,
+      "q_upper_64": "548648787733851675/2475880078570760549798248448",
+      "premise_certified_64": true,
+      "bound_upper_64": "548648787733851675/2475880078022111762064396773"
+    },
+    {
+      "n": 2400,
+      "K_estimates": [
+        1200.7495545910901,
+        1200.7495571175355
+      ],
+      "last_relative_changes": [
+        6.736407916338736e-10,
+        1.0219402097991099e-10
+      ],
+      "frobenius_estimate": 1698.1163093263076,
+      "K_lower": 1200.7495567295869,
+      "family": "Wilkinson",
+      "source_case": "2400_Wilkinson_64",
+      "raw_sha256": "4fca5a568eb27f304affcefe2169e4f127cb86e587ad1bd15b8fef5e80d6b834",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "198035714950658775/288230376151711744",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.6870744078355039,
+      "bound_estimate_32": 2.1956478633883303,
+      "q_lower_64": "198035714950658775/154742504910672534362390528",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.2797758129155336e-09,
+      "bound_estimate_64": 1.2797758145533597e-09
+    },
+    {
+      "n": 4097,
+      "K_estimates": [
+        297739.86455773533,
+        297739.86455770646
+      ],
+      "last_relative_changes": [
+        1.3223421359727005e-12,
+        2.036794030819009e-12
+      ],
+      "frobenius_estimate": 4096.578075703206,
+      "K_lower": 297739.8641480099,
+      "family": "Gaussian",
+      "source_case": "4097_Gaussian_64",
+      "raw_sha256": "6a8053096a53b0bd64e08ec171c655099894aae508017de14710d8e1402bcabf",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "10478347731820333987/36028797018963968",
+      "premise_excluded_32": true,
+      "q_estimate_32": 290.83257319761316,
+      "bound_estimate_32": null,
+      "q_lower_64": "10478347731820333987/19342813113834066795298816",
+      "premise_excluded_64": false,
+      "q_estimate_64": 5.417178817048914e-07,
+      "bound_estimate_64": 5.417181751633137e-07
+    },
+    {
+      "n": 4097,
+      "K_estimates": [
+        362923.3102743007,
+        362923.31027430174
+      ],
+      "last_relative_changes": [
+        1.604297854346613e-16,
+        8.502778628037024e-15
+      ],
+      "frobenius_estimate": 4097.129269378744,
+      "K_lower": 362923.3097138496,
+      "family": "Rademacher",
+      "source_case": "4097_Rademacher_64",
+      "raw_sha256": "0ea921b4a634e52292e0431eaac7bf3f09df7b6b8f79cc8cfb22a0043cf0d7bf",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "25544692512349712541/72057594037927936",
+      "premise_excluded_32": true,
+      "q_estimate_32": 354.50382284970624,
+      "bound_estimate_32": null,
+      "q_lower_64": "25544692512349712541/38685626227668133590597632",
+      "premise_excluded_64": false,
+      "q_estimate_64": 6.603148260148358e-07,
+      "bound_estimate_64": 6.603152620307932e-07
+    },
+    {
+      "n": 4097,
+      "K_estimates": [
+        64.79281494578736,
+        64.79493570412679
+      ],
+      "last_relative_changes": [
+        3.4415806558942114e-05,
+        3.5229511430830036e-05
+      ],
+      "frobenius_estimate": 32.006835982208486,
+      "K_lower": 64.79493566382354,
+      "family": "DenseDD",
+      "source_case": "4097_DenseDD_64",
+      "raw_sha256": "ab88208bf7a9cc6a37a9d4149d31fb42aaa17bedd8c30632c77e691524bd990a",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "4670107054340389053/73786976294838206464",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.06329175271506488,
+      "bound_estimate_32": 0.06756826674529354,
+      "q_lower_64": "4670107054340389053/39614081257132168796771975168",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.1789007618104084e-10,
+      "bound_estimate_64": 1.178900761949389e-10
+    },
+    {
+      "n": 4097,
+      "K_estimates": [
+        64.4779943504615,
+        64.46318210872943
+      ],
+      "last_relative_changes": [
+        3.374956197560336e-05,
+        3.393167933512195e-05
+      ],
+      "frobenius_estimate": 32.00628659963389,
+      "K_lower": 64.47799431035595,
+      "family": "BandDD",
+      "source_case": "4097_BandDD_64",
+      "raw_sha256": "9969058c027745a7955fb0f3a5180e9ffa4ae015db21bbea8773912a01f0f170",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "18589053789068540361/295147905179352825856",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.06298216410966892,
+      "bound_estimate_32": 0.06721554456839643,
+      "q_lower_64": "18589053789068540361/158456325028528675187087900672",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.173134224669429e-10,
+      "bound_estimate_64": 1.1731342248070532e-10
+    },
+    {
+      "n": 4097,
+      "family": "Frank",
+      "source_case": "4097_Frank_64",
+      "frobenius_squared_exact": "23525008091137",
+      "log10_K_lower": 13026.247192634924,
+      "log10_K_upper": 13030.160688594542,
+      "bound_formula": "sqrt(F2)*(n-1)! <= K <= 2*n*sqrt(F2)*(n-1)!",
+      "premise_false_both_precisions": true,
+      "method": "Analytic factorial lower/upper bound; displayed logarithms are approximations, not outward decimal intervals. No floating inverse or spurious condition estimate."
+    },
+    {
+      "n": 4097,
+      "K_estimates": [
+        159.9698162182357,
+        159.95729649147154
+      ],
+      "last_relative_changes": [
+        1.1767918925022092e-05,
+        1.5158049390805247e-05
+      ],
+      "frobenius_estimate": 143.1013626769501,
+      "K_lower": 159.96981610687476,
+      "inverse_residual_norm_upper": 2.1803832805853178e-15,
+      "inverse_norm_upper": 1.8985386325177676,
+      "K_upper": 271.68346540812604,
+      "family": "Grcar",
+      "source_case": "4097_Grcar_64",
+      "raw_sha256": "d0d89c4511277f5e504589adeb40051042161b861c829896664a26b054b941c9",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "2882463571529402533/18446744073709551616",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.1562586634269027,
+      "bound_estimate_32": 0.18519735451335836,
+      "q_upper_32": "4895409090816208741/18446744073709551616",
+      "premise_certified_32": true,
+      "bound_upper_32": "4895409090816208741/13551334982893342875",
+      "q_lower_64": "2882463571529402533/9903520314283042199192993792",
+      "premise_excluded_64": false,
+      "q_estimate_64": 2.9105444145743307e-10,
+      "bound_estimate_64": 2.910544415421457e-10,
+      "q_upper_64": "4895409090816208741/9903520314283042199192993792",
+      "premise_certified_64": true,
+      "bound_upper_64": "4895409090816208741/9903520309387633108376785051"
+    },
+    {
+      "n": 4097,
+      "K_estimates": [
+        2049.2497399173644,
+        2049.249737026576
+      ],
+      "last_relative_changes": [
+        1.1150168609167018e-10,
+        4.95151267079134e-10
+      ],
+      "frobenius_estimate": 2898.076776070641,
+      "K_lower": 2049.249738322083,
+      "family": "Wilkinson",
+      "source_case": "4097_Wilkinson_64",
+      "raw_sha256": "f4f216cbba0c7a23ebec573d8401e1ab6c6afd72a73cac30fbfc96408d8dfcb7",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "18462507063623842767/9223372036854775808",
+      "premise_excluded_32": true,
+      "q_estimate_32": 2.0017090283492665,
+      "bound_estimate_32": null,
+      "q_lower_64": "18462507063623842767/4951760157141521099596496896",
+      "premise_excluded_64": false,
+      "q_estimate_64": 3.728473611826573e-09,
+      "bound_estimate_64": 3.728473625728089e-09
+    },
+    {
+      "n": 5777,
+      "K_estimates": [
+        2012896.248512603,
+        2012896.2485126173
+      ],
+      "last_relative_changes": [
+        1.142181259985755e-15,
+        1.142181259985747e-15
+      ],
+      "frobenius_estimate": 5778.008680744787,
+      "K_lower": 2012896.2335701315,
+      "family": "Gaussian",
+      "source_case": "5777_Gaussian_64",
+      "raw_sha256": "0c01e5d8ae35e07a2a527e5f4f12fd48f0f0074df1327f2d36f860e1af78061b",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "12486008455379477971/4503599627370496",
+      "premise_excluded_32": true,
+      "q_estimate_32": 2772.450835146282,
+      "bound_estimate_32": null,
+      "q_lower_64": "12486008455379477971/2417851639229258349412352",
+      "premise_excluded_64": false,
+      "q_estimate_64": 5.164092099566538e-06,
+      "bound_estimate_64": 5.164118767551467e-06
+    },
+    {
+      "n": 5777,
+      "K_estimates": [
+        725464.7717122431,
+        725464.7717122514
+      ],
+      "last_relative_changes": [
+        1.2674565478162855e-14,
+        4.526630527915254e-15
+      ],
+      "frobenius_estimate": 5777.1172958492025,
+      "K_lower": 725464.7692002408,
+      "family": "Rademacher",
+      "source_case": "5777_Rademacher_64",
+      "raw_sha256": "3035d6e9befdc2fad3b1a908575b7ef3bd872c3d127e0ddbd585de15c60dcdd2",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "36000501531063280765/36028797018963968",
+      "premise_excluded_32": true,
+      "q_estimate_32": 999.2146459058943,
+      "bound_estimate_32": null,
+      "q_lower_64": "36000501531063280765/19342813113834066795298816",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.8611823132371423e-06,
+      "bound_estimate_64": 1.8611857772431925e-06
+    },
+    {
+      "n": 5777,
+      "K_estimates": [
+        76.74258687951091,
+        76.73394392434103
+      ],
+      "last_relative_changes": [
+        3.123451035454463e-05,
+        3.256756832647888e-05
+      ],
+      "frobenius_estimate": 53.59405521342928,
+      "K_lower": 76.74258677307547,
+      "family": "DenseDD",
+      "source_case": "5777_DenseDD_64",
+      "raw_sha256": "28e327d44408d888183a883a567c2dd83e2a19842118fc8cdd641733955477d2",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "31197414418275193433/295147905179352825856",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.10570095167229998,
+      "bound_estimate_32": 0.11819419004186141,
+      "q_lower_64": "31197414418275193433/158456325028528675187087900672",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.9688336490150538e-10,
+      "bound_estimate_64": 1.9688336494026843e-10
+    },
+    {
+      "n": 5777,
+      "K_estimates": [
+        76.41827756189781,
+        76.42882378560205
+      ],
+      "last_relative_changes": [
+        2.8858278507981973e-05,
+        3.2117350909987724e-05
+      ],
+      "frobenius_estimate": 53.59340284447277,
+      "K_lower": 76.42882367960084,
+      "family": "BandDD",
+      "source_case": "5777_BandDD_64",
+      "raw_sha256": "f85442a35344b04226e9a31aa821d88e32e4835b7d1aaff397389ac23c8fec36",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "7767465842936418685/73786976294838206464",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.10526879191623283,
+      "bound_estimate_32": 0.11765409652099368,
+      "q_lower_64": "7767465842936418685/39614081257132168796771975168",
+      "premise_excluded_64": false,
+      "q_estimate_64": 1.9607840462817406e-10,
+      "bound_estimate_64": 1.960784046666208e-10
+    },
+    {
+      "n": 5777,
+      "family": "Frank",
+      "source_case": "5777_Frank_64",
+      "frobenius_squared_exact": "92945679522857",
+      "log10_K_lower": 19227.937714950207,
+      "log10_K_upper": 19232.000447313414,
+      "bound_formula": "sqrt(F2)*(n-1)! <= K <= 2*n*sqrt(F2)*(n-1)!",
+      "premise_false_both_precisions": true,
+      "method": "Analytic factorial lower/upper bound; displayed logarithms are approximations, not outward decimal intervals. No floating inverse or spurious condition estimate."
+    },
+    {
+      "n": 5777,
+      "K_estimates": [
+        189.93673172219664,
+        189.94809481441828
+      ],
+      "last_relative_changes": [
+        1.0050306982776026e-05,
+        1.5047167800702666e-05
+      ],
+      "frobenius_estimate": 169.93528179868946,
+      "K_lower": 189.94809456603755,
+      "inverse_residual_norm_upper": 2.1803832805859812e-15,
+      "inverse_norm_upper": 1.898538632517954,
+      "K_upper": 322.62869752263714,
+      "family": "Grcar",
+      "source_case": "5777_Grcar_64",
+      "raw_sha256": "97f1c22c9a60a9284fb053dc01ac6c5be714340c2410f5adc7b95c9c48fa66e8",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "38608872031255604801/147573952589676412928",
+      "premise_excluded_32": false,
+      "q_estimate_32": 0.26162389367649425,
+      "bound_estimate_32": 0.3543233474592806,
+      "q_upper_32": "4098596686610742987/9223372036854775808",
+      "premise_certified_32": true,
+      "bound_upper_32": "4098596686610742987/5124775350244032821",
+      "q_lower_64": "38608872031255604801/79228162514264337593543950336",
+      "premise_excluded_64": false,
+      "q_estimate_64": 4.873124764794377e-10,
+      "bound_estimate_64": 4.873124767169112e-10,
+      "q_upper_64": "4098596686610742987/4951760157141521099596496896",
+      "premise_certified_64": true,
+      "bound_upper_64": "4098596686610742987/4951760153042924412985753909"
+    },
+    {
+      "n": 5777,
+      "K_estimates": [
+        2889.2497961462086,
+        2889.24980199998
+      ],
+      "last_relative_changes": [
+        1.880271302317092e-09,
+        1.330052647863919e-09
+      ],
+      "frobenius_estimate": 4086.0162750532454,
+      "K_lower": 2889.249797649872,
+      "family": "Wilkinson",
+      "source_case": "5777_Wilkinson_64",
+      "raw_sha256": "7453378c179179a54a03ec84e5db7fb3fddce62b21890903c0473a7f7e3be73c",
+      "method": "Two deterministic inverse-power iterations using double LU and transpose solves, or stable analytic bidiagonal inverse/adjoint for Wilkinson; estimates, not certified upper bounds. K_lower uses outward scalar residual enclosures. Grcar additionally has an outward inverse-residual upper bound.",
+      "q_lower_32": "36704328345148665683/9223372036854775808",
+      "premise_excluded_32": true,
+      "q_estimate_32": 3.9794912591347416,
+      "bound_estimate_32": null,
+      "q_lower_64": "36704328345148665683/4951760157141521099596496896",
+      "premise_excluded_64": false,
+      "q_estimate_64": 7.41238009023432e-09,
+      "bound_estimate_64": 7.412380145177698e-09
+    }
+  ],
+  "scope": "Original28 distinct matrices shared by the two precisions. Estimates are not proof of premise. Bounds are conditional on IEEE round-to-nearest/correct FMA/sqrt and the reviewed native source, not formal compiled-code proofs."
+}

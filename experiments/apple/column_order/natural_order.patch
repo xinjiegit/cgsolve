@@ -1,0 +1,84 @@
+diff -ru a/solver/apple/float32/solver.cpp b/solver/apple/float32/solver.cpp
+--- a/solver/apple/float32/solver.cpp
++++ b/solver/apple/float32/solver.cpp
+@@ -137,7 +137,7 @@
+ 
+ template<class T> int select_input_scale(State<T>& s, const T* A,
+                                          std::size_t lda, const T* b) {
+-    const bool cache_scores=!s.upper&&!s.banded;
++    const bool cache_scores=false; // column_order study: no column norms needed
+     UInt<T> largest=cache_scores?largest_input_scores(A,s.n,lda,s.raw_scores.data()):largest_input(A,s.n,lda);
+     if(largest>=exponent_mask<T>)return -3;
+     for (std::size_t i = 0; i < s.n; ++i) {
+@@ -156,7 +156,7 @@
+ 
+ template<class T> int select_column_order(State<T>& s, const T* A, std::size_t lda) {
+     std::iota(s.permutation.begin(), s.permutation.end(), std::size_t{0});
+-    if (s.upper || s.banded) return 0;
++    return 0; // column_order study: no column sort, natural column order
+ 
+     constexpr int p = Format<T>::fraction_bits + 1;
+     const std::size_t blocks = s.n / 16 + (s.n % 16 != 0 ? 1 : 0);
+diff -ru a/solver/apple/float64/solver.cpp b/solver/apple/float64/solver.cpp
+--- a/solver/apple/float64/solver.cpp
++++ b/solver/apple/float64/solver.cpp
+@@ -137,7 +137,7 @@
+ 
+ template<class T> int select_input_scale(State<T>& s, const T* A,
+                                          std::size_t lda, const T* b) {
+-    const bool cache_scores=!s.upper&&!s.banded;
++    const bool cache_scores=false; // column_order study: no column norms needed
+     UInt<T> largest=cache_scores?largest_input_scores(A,s.n,lda,s.raw_scores.data()):largest_input(A,s.n,lda);
+     if(largest>=exponent_mask<T>)return -3;
+     for (std::size_t i = 0; i < s.n; ++i) {
+@@ -156,7 +156,7 @@
+ 
+ template<class T> int select_column_order(State<T>& s, const T* A, std::size_t lda) {
+     std::iota(s.permutation.begin(), s.permutation.end(), std::size_t{0});
+-    if (s.upper || s.banded) return 0;
++    return 0; // column_order study: no column sort, natural column order
+ 
+     constexpr int p = Format<T>::fraction_bits + 1;
+     const std::size_t blocks = s.n / 16 + (s.n % 16 != 0 ? 1 : 0);
+diff -ru a/solver/apple/reference/float32/solver.cpp b/solver/apple/reference/float32/solver.cpp
+--- a/solver/apple/reference/float32/solver.cpp
++++ b/solver/apple/reference/float32/solver.cpp
+@@ -137,7 +137,7 @@
+ 
+ template<class T> int select_input_scale(State<T>& s, const T* A,
+                                          std::size_t lda, const T* b) {
+-    const bool cache_scores=!s.upper&&!s.banded;
++    const bool cache_scores=false; // column_order study: no column norms needed
+     UInt<T> largest=cache_scores?largest_input_scores(A,s.n,lda,s.raw_scores.data()):largest_input(A,s.n,lda);
+     if(largest>=exponent_mask<T>)return -3;
+     for (std::size_t i = 0; i < s.n; ++i) {
+@@ -156,7 +156,7 @@
+ 
+ template<class T> int select_column_order(State<T>& s, const T* A, std::size_t lda) {
+     std::iota(s.permutation.begin(), s.permutation.end(), std::size_t{0});
+-    if (s.upper || s.banded) return 0;
++    return 0; // column_order study: no column sort, natural column order
+ 
+     constexpr int p = Format<T>::fraction_bits + 1;
+     const std::size_t blocks = s.n / 16 + (s.n % 16 != 0 ? 1 : 0);
+diff -ru a/solver/apple/reference/float64/solver.cpp b/solver/apple/reference/float64/solver.cpp
+--- a/solver/apple/reference/float64/solver.cpp
++++ b/solver/apple/reference/float64/solver.cpp
+@@ -137,7 +137,7 @@
+ 
+ template<class T> int select_input_scale(State<T>& s, const T* A,
+                                          std::size_t lda, const T* b) {
+-    const bool cache_scores=!s.upper&&!s.banded;
++    const bool cache_scores=false; // column_order study: no column norms needed
+     UInt<T> largest=cache_scores?largest_input_scores(A,s.n,lda,s.raw_scores.data()):largest_input(A,s.n,lda);
+     if(largest>=exponent_mask<T>)return -3;
+     for (std::size_t i = 0; i < s.n; ++i) {
+@@ -156,7 +156,7 @@
+ 
+ template<class T> int select_column_order(State<T>& s, const T* A, std::size_t lda) {
+     std::iota(s.permutation.begin(), s.permutation.end(), std::size_t{0});
+-    if (s.upper || s.banded) return 0;
++    return 0; // column_order study: no column sort, natural column order
+ 
+     constexpr int p = Format<T>::fraction_bits + 1;
+     const std::size_t blocks = s.n / 16 + (s.n % 16 != 0 ? 1 : 0);

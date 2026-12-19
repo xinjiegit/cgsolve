@@ -1,0 +1,10 @@
+/build/
+/build-ubsan/
+/data/
+/runs/
+tables/generated/
+__pycache__/
+*.pyc
+.DS_Store
+proof/.lake/
+proof/build/

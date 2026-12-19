@@ -1,0 +1,59 @@
+{
+  "platform": {
+    "machine": "Apple M4 Pro (Mac16,8), 12 CPU cores (8 performance, 4 efficiency), 24 GiB",
+    "os": "macOS 26.5 (build 25F71)",
+    "arch": "arm64"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "solver_flags": "-std=c++20 -O3 -mcpu=apple-m4 -fno-fast-math -ffp-contract=off (float32 solver object also -funroll-loops)",
+  "elimination_threads_including_caller": {
+    "float32": {
+      "1025": 8,
+      "2400": 8,
+      "4097": 12,
+      "5777": 12
+    },
+    "float64": {
+      "1025": 8,
+      "2400": 12,
+      "4097": 12,
+      "5777": 12
+    }
+  },
+  "libraries": {
+    "CG_OPENBLAS_DYLIB": {
+      "name": "OpenBLAS (scipy-openblas32 wheel 0.3.34.481.3), lib/libscipy_openblas.dylib",
+      "sha256": "ba6547900061e3f1acbbdec06192c5dc2726565871e7d9af245b4af9951af715"
+    },
+    "CG_ARMPL_DYLIB": {
+      "name": "Arm Performance Libraries 26.07 (flang-22), lib/libarmpl_lp64_mp.dylib",
+      "sha256": "9d86ecb5539959bff479c8e5581d79ec1ea50de1cdcc9f3a74709965e070453b"
+    },
+    "Accelerate": {
+      "name": "Apple Accelerate, macOS 26.5 (system framework)"
+    }
+  },
+  "measured_binaries_sha256": {
+    "float32 bench": "cb96f2f70770f1a5b69f01d2fc9cd886fe091dfa77e2ae9bc3fa22f5822b3dec",
+    "float64 bench": "8c0f5d35a42dc4e68eca511fd58496d146d4b400c5825a365932d750b1ee0537"
+  },
+  "protocol": {
+    "warmup": "One per method/case/protocol before block zero; block one has no additional warmup",
+    "defaults": "All inherited thread/library/block overrides removed; no forced BLAS threading in default QR/LU harnesses",
+    "profiles": "Every distinct retained QR profile from current all56 plan; no new tuning",
+    "jobs_per_timing_protocol": 644,
+    "accuracy_jobs": 224,
+    "solver_calls": {
+      "timed": 6440,
+      "warmup": 644,
+      "accuracy": 224,
+      "total": 7308
+    }
+  },
+  "started_utc": "2026-12-11T07:10:01.560317+00:00",
+  "notes": [
+    "Background operating-system activity was not controlled and load averages were not recorded; the machine had interactive applications open.",
+    "Thread counts of vendor libraries are requested limits, not measured worker counts.",
+    "Measured with the release build, built by build.sh."
+  ]
+}

@@ -1,0 +1,2 @@
+numpy==2.2.6   # input generation (bit-identical random streams), analysis, SVD study
+mpmath         # experiments/conditioning/certified/check_certified.py only

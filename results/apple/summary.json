@@ -1,0 +1,58 @@
+[
+  {
+    "bits": 32,
+    "cases": 24,
+    "qr_default": {
+      "successful_cases": 24,
+      "ours_lower_error": 19,
+      "ties": 0,
+      "positive_error_ratio_cases": 23,
+      "geomean_error_ratio": 0.017674187272193685
+    },
+    "lu_default": {
+      "successful_cases": 20,
+      "ours_lower_error": 20,
+      "ties": 0,
+      "positive_error_ratio_cases": 19,
+      "geomean_error_ratio": 0.03961975995075405
+    },
+    "primary": {
+      "qr_time_geomean": 0.7058493872401724,
+      "qr_time_wins": 21,
+      "lu_time_geomean": 1.783489045558086
+    },
+    "repeat": {
+      "qr_time_geomean": 0.7150527088945906,
+      "qr_time_wins": 22,
+      "lu_time_geomean": 1.8038170332732746
+    }
+  },
+  {
+    "bits": 64,
+    "cases": 24,
+    "qr_default": {
+      "successful_cases": 24,
+      "ours_lower_error": 24,
+      "ties": 0,
+      "positive_error_ratio_cases": 16,
+      "geomean_error_ratio": 0.07892066029966063
+    },
+    "lu_default": {
+      "successful_cases": 20,
+      "ours_lower_error": 20,
+      "ties": 0,
+      "positive_error_ratio_cases": 16,
+      "geomean_error_ratio": 0.054950920944318166
+    },
+    "primary": {
+      "qr_time_geomean": 0.6690583636452584,
+      "qr_time_wins": 20,
+      "lu_time_geomean": 1.5096833536438845
+    },
+    "repeat": {
+      "qr_time_geomean": 0.6793293494662003,
+      "qr_time_wins": 19,
+      "lu_time_geomean": 1.545018990486368
+    }
+  }
+]

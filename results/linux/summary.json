@@ -1,0 +1,150 @@
+[
+ {
+  "bits": 32,
+  "systems": 24,
+  "aocl_qr": {
+   "valid": 24,
+   "ours_smaller": 16,
+   "error_ratio_geomean": 0.11488539386830156,
+   "error_ratio_pairs": 23,
+   "losses": [
+    {
+     "family": "gaussian",
+     "n": 1025,
+     "ratio": 9.579848577501004
+    },
+    {
+     "family": "gaussian",
+     "n": 2400,
+     "ratio": 2.6947575892904054
+    },
+    {
+     "family": "gaussian",
+     "n": 4097,
+     "ratio": 1.9840012816235937
+    },
+    {
+     "family": "gaussian",
+     "n": 5777,
+     "ratio": 2.7142114424321004
+    },
+    {
+     "family": "rademacher",
+     "n": 1025,
+     "ratio": 7.091557571165668
+    },
+    {
+     "family": "rademacher",
+     "n": 2400,
+     "ratio": 1.123595125605279
+    },
+    {
+     "family": "rademacher",
+     "n": 4097,
+     "ratio": 1.520116490020747
+    },
+    {
+     "family": "rademacher",
+     "n": 5777,
+     "ratio": 3.537186955814584
+    }
+   ],
+   "worst_loss_ratio": 9.579848577501004
+  },
+  "aocl_lu": {
+   "valid": 20,
+   "ours_smaller": 20,
+   "error_ratio_geomean": 0.09365181010956414,
+   "error_ratio_pairs": 19,
+   "losses": [],
+   "worst_loss_ratio": null
+  },
+  "primary": {
+   "qr_faster": 7,
+   "qr_time_geomean": 1.2651655059228948,
+   "qr_fastest_backend": {
+    "oneMKL 2026.2 QR": 18,
+    "AOCL 5.3.2 QR": 6
+   },
+   "qr_fastest_call": {
+    "qr_faster": 5,
+    "qr_time_geomean": 1.3547564520322348
+   },
+   "lu_valid": 20,
+   "lu_time_geomean": 0.11551204474160975
+  },
+  "repeat": {
+   "qr_faster": 8,
+   "qr_time_geomean": 1.249210694079773,
+   "qr_fastest_backend": {
+    "oneMKL 2026.2 QR": 19,
+    "AOCL 5.3.2 QR": 5
+   },
+   "qr_fastest_call": {
+    "qr_faster": 7,
+    "qr_time_geomean": 1.3804465245088677
+   },
+   "lu_valid": 20,
+   "lu_time_geomean": 0.11282727755088047
+  }
+ },
+ {
+  "bits": 64,
+  "systems": 24,
+  "aocl_qr": {
+   "valid": 24,
+   "ours_smaller": 22,
+   "error_ratio_geomean": 0.10817211759720564,
+   "error_ratio_pairs": 16,
+   "losses": [
+    {
+     "family": "gaussian",
+     "n": 2400,
+     "ratio": 1.110911006692504
+    },
+    {
+     "family": "rademacher",
+     "n": 4097,
+     "ratio": 1.4098163037856506
+    }
+   ],
+   "worst_loss_ratio": 1.4098163037856506
+  },
+  "aocl_lu": {
+   "valid": 20,
+   "ours_smaller": 20,
+   "error_ratio_geomean": 0.04909590289046588,
+   "error_ratio_pairs": 16,
+   "losses": [],
+   "worst_loss_ratio": null
+  },
+  "primary": {
+   "qr_faster": 16,
+   "qr_time_geomean": 0.9178240514230637,
+   "qr_fastest_backend": {
+    "oneMKL 2026.2 QR": 18,
+    "AOCL 5.3.2 QR": 6
+   },
+   "qr_fastest_call": {
+    "qr_faster": 11,
+    "qr_time_geomean": 1.0856756299214305
+   },
+   "lu_valid": 20,
+   "lu_time_geomean": 2.343101681343529
+  },
+  "repeat": {
+   "qr_faster": 15,
+   "qr_time_geomean": 0.9301949960083796,
+   "qr_fastest_backend": {
+    "oneMKL 2026.2 QR": 19,
+    "AOCL 5.3.2 QR": 5
+   },
+   "qr_fastest_call": {
+    "qr_faster": 11,
+    "qr_time_geomean": 1.0696423800483346
+   },
+   "lu_valid": 20,
+   "lu_time_geomean": 2.025270752992649
+  }
+ }
+]
